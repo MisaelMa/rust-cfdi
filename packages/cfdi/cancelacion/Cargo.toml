@@ -1,0 +1,10 @@
+[package]
+name = "cfdi-cancelacion"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
